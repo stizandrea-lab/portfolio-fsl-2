@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="it" class="scroll-smooth">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Andrea Stiz — Academic PCTO Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#000000",
+                        "on-primary": "#ffffff",
+                        "surface": "#ffffff",
+                        "background": "#f4f4f4",
+                        "secondary": "#5d5f5f",
+                        "accent": "#00ff66"
+                    },
+                    fontFamily: {
+                        "sans": ["Inter", "sans-serif"],
+                        "mono": ["JetBrains Mono", "monospace"]
+                    },
+                    animation: {
+                        'marquee': 'marquee 25s linear infinite',
+                        'spin-slow': 'spin 12s linear infinite'
+                    },
+                    keyframes: {
+                        marquee: {
+                            '0%': { transform: 'translateX(0%)' },
+                            '100%': { transform: 'translateX(-100%)' }
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .vertical-text { writing-mode: vertical-rl; transform: rotate(180deg); }
+        .text-stroke { -webkit-text-stroke: 1px currentColor; }
+        .text-stroke-thick { -webkit-text-stroke: 2px #000000; }
+        * { border-radius: 0px !important; }
+    </style>
+</head>
+<body class="bg-background text-primary antialiased min-h-screen relative selection:bg-primary selection:text-white">
+
+    <!-- NAVIGATION BAR -->
+    <nav class="fixed top-0 w-full z-50 p-4 md:p-6 pointer-events-none">
+        <div class="max-w-screen-2xl mx-auto flex justify-between items-center pointer-events-auto">
+            <div class="bg-surface border-4 border-primary px-6 py-4 flex items-center gap-4 shadow-[4px_4px_0px_0px_rgba(0,0,0,1)]">
+                <div class="w-3 h-3 bg-primary animate-pulse"></div>
+                <span class="font-mono text-xs md:text-sm font-bold tracking-widest uppercase">STIZ ANDREA MAIN</span>
+            </div>
+            <div class="bg-primary text-white border-4 border-primary flex font-mono text-xs uppercase shadow-[4px_4px_0px_0px_rgba(0,0,0,0.3)]">
+                <a href="#registry" class="px-6 py-4 border-r-2 border-white/20 hover:bg-surface hover:text-primary transition-colors duration-150">Esplora Moduli</a>
+                <div class="px-6 py-4 hidden lg:block text-neutral-400">SYS STATUS: ACTIVE</div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- LEFT SIDEBAR DECORATION -->
+    <aside class="hidden xl:flex fixed left-0 top-0 h-screen w-20 border-r-4 border-primary bg-surface flex-col items-center justify-between py-12 z-40">
+        <span class="material-symbols-outlined text-2xl font-bold">terminal</span>
+        <div class="vertical-text font-mono text-xs tracking-[0.3em] uppercase text-secondary font-medium">
+            LICEO SCIENTIFICO E. AMALDI • MATURITÀ 2025 • PORTFOLIO PCTO
+        </div>
+        <div class="w-10 h-10 border-4 border-primary rounded-full flex items-center justify-center animate-spin-slow">
+            <span class="material-symbols-outlined text-sm font-bold">autorenew</span>
+        </div>
+    </aside>
+
+    <!-- MAIN GRID CONTAINER -->
+    <main class="xl:ml-20 pt-32 px-4 md:px-8 lg:px-12 max-w-screen-2xl mx-auto pb-32">
+
+        <!-- HERO SECTION (ASYNCHRONOUS EDITORIAL) -->
+        <section class="relative min-h-[65vh] flex flex-col justify-center border-b-4 border-primary pb-16 mb-16">
+            <div class="absolute right-0 top-1/2 -translate-y-1/2 opacity-[0.03] pointer-events-none select-none font-sans font-black tracking-tighter text-[14rem] uppercase">
+                STZ99X
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start relative z-10">
+                <div class="lg:col-span-8">
+                    <div class="font-mono text-xs md:text-sm uppercase tracking-widest text-secondary mb-6 flex items-center gap-2">
+                        <span>[FILE LOG ACADEMIC TRACK 2023 2025]</span>
+                    </div>
+                    <h1 class="text-5xl md:text-8xl lg:text-[7.5rem] font-black uppercase tracking-tighter leading-[0.85] mb-8">
+                        Percorsi <br><span class="text-transparent text-stroke text-stroke-thick">Formativi</span>.
+                    </h1>
+                </div>
+                <div class="lg:col-span-4 lg:pt-12 font-mono text-sm text-secondary space-y-6 border-l-4 border-primary pl-6 bg-surface p-6 border-2 shadow-[6px_6px_0px_0px_rgba(0,0,0,1)]">
+                    <p class="leading-relaxed">
+                        Un'infrastruttura documentale statica progettata per digitalizzare, analizzare e presentare le attività di PCTO svolte nel corso del triennio.
+                    </p>
+                    <div class="text-xs uppercase space-y-1 text-primary pt-4 border-t border-dashed border-neutral-400">
+                        <div><strong>STUDENTE:</strong> Andrea Stiz</div>
+                        <div><strong>CLASSE:</strong> Quinta (Indirizzo Informatico)</div>
+                        <div><strong>ISTITUTO:</strong> Liceo Scientifico E. Amaldi</div>
+                        <div><strong>LOCALITÀ:</strong> Bergamo, Italia</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- INTERACTIVE METRICS SUB-BAR -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-16 font-mono text-xs uppercase border-t-2 border-primary pt-8">
+                <div>
+                    <div class="text-secondary">[ORE COMPLETATE]</div>
+                    <div class="text-xl font-bold mt-1">120</div>
+                </div>
+                <div>
+                    <div class="text-secondary">[ESPERIENZE SVOLTE]</div>
+                    <div class="text-xl font-bold mt-1">3</div>
+                </div>
+                <div>
+                    <div class="text-secondary">[SETTORI]</div>
+                    <div class="text-xl font-bold mt-1">SCIENTIFICO</div>
+                </div>
+                <div>
+                    <div class="text-secondary">[SETTORI]</div>
+                    <div class="text-xl font-bold mt-1">ANALITICO E BUROCRATICO</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TICKER / MARQUEE -->
+        <div class="overflow-hidden bg-primary text-white border-4 border-primary py-4 mb-20 flex whitespace-nowrap -mx-4 md:-mx-8 lg:-mx-12 xl:-mx-0 shadow-[4px_4px_0px_0px_rgba(0,0,0,0.2)]">
+            <div class="animate-marquee flex gap-12 font-mono text-xs md:text-sm font-bold uppercase items-center tracking-widest">
+                <span>EXPERIENCES REGISTERED IN DATABASE</span>
+                <span class="w-2 h-2 bg-white rounded-full"></span>
+                <span>SYSTEM STATUS: VALIDATED</span>
+                <span class="w-2 h-2 bg-white rounded-full"></span>
+                <span>OPERATIONAL COMPUTER SCIENCE</span>
+                <span class="w-2 h-2 bg-white rounded-full"></span>
+                <span>EXPERIENCES REGISTERED IN DATABASE</span>
+                <span class="w-2 h-2 bg-white rounded-full"></span>
+                <span>SYSTEM STATUS: VALIDATED</span>
+                <span class="w-2 h-2 bg-white rounded-full"></span>
+                <span>OPERATIONAL COMPUTER SCIENCE</span>
+                <span class="w-2 h-2 bg-white rounded-full"></span>
+            </div>
+        </div>
+
+        <!-- EXPERIENCES ARCHIVE SYSTEM -->
+        <section id="registry" class="space-y-0 border-t-4 border-primary">
+            
+            <!-- EXP 1 BLOCK -->
+            <a href="exp1.html" class="group relative block border-b-4 border-primary bg-surface hover:bg-primary hover:text-white transition-all duration-300">
+                <div class="p-8 md:p-12 flex flex-col lg:flex-row lg:items-center justify-between gap-8">
+                    <div class="flex items-start md:items-center gap-6 md:gap-10">
+                        <span class="font-mono text-4xl md:text-7xl font-bold text-neutral-300 group-hover:text-neutral-700 transition-colors">01</span>
+                        <div>
+                            <div class="font-mono text-xs uppercase tracking-widest text-secondary group-hover:text-neutral-400 mb-1">[EDITORIAL REDACTION]</div>
+                            <h2 class="text-2xl md:text-4xl lg:text-5xl font-black uppercase tracking-tight">Rivista Infosostenibile</h2>
+                        </div>
+                    </div>
+                    <div class="flex items-center justify-between lg:justify-end gap-8 border-t border-neutral-200 lg:border-t-0 pt-4 lg:pt-0">
+                        <div class="font-mono text-xs uppercase text-secondary group-hover:text-neutral-300 tracking-wider">
+                            Team Working - Statistical Analysis - Writing
+                        </div>
+                        <span class="material-symbols-outlined text-4xl transform group-hover:translate-x-4 transition-transform duration-200">arrow_right_alt</span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- EXP 2 BLOCK -->
+            <a href="exp2.html" class="group relative block border-b-4 border-primary bg-surface hover:bg-primary hover:text-white transition-all duration-300">
+                <div class="p-8 md:p-12 flex flex-col lg:flex-row lg:items-center justify-between gap-8">
+                    <div class="flex items-start md:items-center gap-6 md:gap-10">
+                        <span class="font-mono text-4xl md:text-7xl font-bold text-neutral-300 group-hover:text-neutral-700 transition-colors">02</span>
+                        <div>
+                            <div class="font-mono text-xs uppercase tracking-widest text-secondary group-hover:text-neutral-400 mb-1">[INDUSTRIAL CHEMISTRY LAB]</div>
+                            <h2 class="text-2xl md:text-4xl lg:text-5xl font-black uppercase tracking-tight">Gapi Paints SPA</h2>
+                        </div>
+                    </div>
+                    <div class="flex items-center justify-between lg:justify-end gap-8 border-t border-neutral-200 lg:border-t-0 pt-4 lg:pt-0">
+                        <div class="font-mono text-xs uppercase text-secondary group-hover:text-neutral-300 tracking-wider">
+                            Quality Control - Safety - Spectrum Analysis
+                        </div>
+                        <span class="material-symbols-outlined text-4xl transform group-hover:translate-x-4 transition-transform duration-200">arrow_right_alt</span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- EXP 3 BLOCK -->
+            <a href="exp3.html" class="group relative block border-b-4 border-primary bg-surface hover:bg-primary hover:text-white transition-all duration-300">
+                <div class="p-8 md:p-12 flex flex-col lg:flex-row lg:items-center justify-between gap-8">
+                    <div class="flex items-start md:items-center gap-6 md:gap-10">
+                        <span class="font-mono text-4xl md:text-7xl font-bold text-neutral-300 group-hover:text-neutral-700 transition-colors">03</span>
+                        <div>
+                            <div class="font-mono text-xs uppercase tracking-widest text-secondary group-hover:text-neutral-400 mb-1">[FINANCE DATA MANAGEMENT]</div>
+                            <h2 class="text-2xl md:text-4xl lg:text-5xl font-black uppercase tracking-tight">Studio Commercialistico Molteni</h2>
+                        </div>
+                    </div>
+                    <div class="flex items-center justify-between lg:justify-end gap-8 border-t border-neutral-200 lg:border-t-0 pt-4 lg:pt-0">
+                        <div class="font-mono text-xs uppercase text-secondary group-hover:text-neutral-300 tracking-wider">
+                            Digitalization - Fiscal - Problem Solving
+                        </div>
+                        <span class="material-symbols-outlined text-4xl transform group-hover:translate-x-4 transition-transform duration-200">arrow_right_alt</span>
+                    </div>
+                </div>
+            </a>
+        </section>
+
+        <!-- FOOTER TELEMETRY -->
+        <footer class="mt-24 pt-8 border-t-2 border-dashed border-primary flex flex-col md:flex-row justify-between font-mono text-xs text-secondary gap-4">
+            <div>© 2026 Andrea Stiz — Tutti i diritti riservati. </div>
+            <div>[REPORT PORTFOLIO PCTO]</div>
+        </footer>
+
+    </main>
+</body>
+</html>
